@@ -206,30 +206,264 @@
       <div class="sponsors-grid">
 
         <div class="sponsor-card">
-          <img src="assets/patrocinadores/roloff.png"
-               alt="Logo Roloff Transportes"
-               class="sponsor-logo"
-               onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+      <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Site oficial do Los Pescadores — elenco, jogos, resultados, história e patrocinadores.">
+  <title>Los Pescadores | Site Oficial</title>
+
+  <!-- IMAGENS NA PASTA PRINCIPAL -->
+  <link rel="icon" href="escudo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#inicio" aria-label="Los Pescadores - início">
+    <img id="crest-small" src="escudo.png" alt="Escudo Los Pescadores"
+      onerror="this.style.display='none';document.querySelector('.crest-fallback').style.display='grid'">
+    <span class="crest-fallback">LP</span>
+    <span>LOS <b>PESCADORES</b></span>
+  </a>
+
+  <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">☰</button>
+
+  <nav id="main-nav">
+    <a href="#inicio">INÍCIO</a>
+    <a href="#elenco">ELENCO</a>
+    <a href="#jogos">JOGOS</a>
+    <a href="#estatisticas">ESTATÍSTICAS</a>
+    <a href="#historia">HISTÓRIA</a>
+    <a href="#camisa">CAMISA</a>
+    <a href="#artilharia">ARTILHARIA</a>
+    <a href="#patrocinadores">PATROCINADORES</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- INÍCIO -->
+  <section class="hero" id="inicio">
+    <div class="hero-noise"></div>
+
+    <div class="hero-content">
+      <p class="eyebrow"><span></span> CLUBE DE FUTEBOL</p>
+
+      <h1>MAIS QUE UM<br><em>TIME.</em><br>UMA FAMÍLIA.</h1>
+
+      <p class="hero-copy">
+        Raça, união e paixão dentro de campo.<br>
+        Essa é a identidade dos Los Pescadores.
+      </p>
+
+      <a class="button button-light" href="#elenco">
+        CONHEÇA O ELENCO <span>↗</span>
+      </a>
+    </div>
+
+    <div class="hero-mark">
+      <img src="escudo.png" alt="Escudo do Los Pescadores"
+        onerror="this.style.display='none';document.querySelector('.big-fallback').style.display='grid'">
+      <div class="big-fallback">LP</div>
+    </div>
+
+    <div class="hero-bottom">
+      <span>LOS PESCADORES FC</span>
+      <span>DESDE <b id="founded-year">—</b></span>
+      <span>ORGULHO • RESPEITO • UNIÃO</span>
+    </div>
+  </section>
+
+  <!-- ELENCO -->
+  <section class="section" id="elenco">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">QUEM DEFENDE A CAMISA</p>
+        <h2>O <em>ELENCO</em></h2>
+      </div>
+      <span class="section-index">01 / 06</span>
+    </div>
+
+    <div class="toolbar">
+      <input id="player-search" type="search"
+        placeholder="Buscar jogador..." aria-label="Buscar jogador">
+
+      <select id="position-filter" aria-label="Filtrar por posição">
+        <option value="">Todas as posições</option>
+        <option>Goleiro</option>
+        <option>Defensor</option>
+        <option>Meio-campista</option>
+        <option>Atacante</option>
+      </select>
+    </div>
+
+    <div class="player-grid" id="player-grid"></div>
+  </section>
+
+  <!-- JOGOS -->
+  <section class="dark-section" id="jogos">
+    <div class="section section-inner">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">AGENDA E RESULTADOS</p>
+          <h2>NA <em>DISPUTA</em></h2>
+        </div>
+        <span class="section-index">02 / 06</span>
+      </div>
+
+      <div class="match-columns">
+        <div>
+          <h3>PRÓXIMOS JOGOS</h3>
+          <div id="upcoming-matches" class="match-list"></div>
+        </div>
+
+        <div>
+          <h3>ÚLTIMOS RESULTADOS</h3>
+          <div id="past-matches" class="match-list"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTATÍSTICAS -->
+  <section class="section" id="estatisticas">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">NÚMEROS DO CLUBE</p>
+        <h2>OS <em>NÚMEROS</em></h2>
+      </div>
+      <span class="section-index">03 / 06</span>
+    </div>
+
+    <div class="stats-grid" id="stats-grid"></div>
+
+    <p class="small-note">
+      As estatísticas são calculadas com base nas partidas cadastradas neste site.
+    </p>
+  </section>
+
+  <!-- HISTÓRIA -->
+  <section class="story-section" id="historia">
+    <div class="story-copy">
+      <p class="eyebrow">NOSSA IDENTIDADE</p>
+      <h2>UMA HISTÓRIA<br>ESCRITA COM <em>RAÇA.</em></h2>
+
+      <p id="club-history">
+        A história dos Los Pescadores é construída por cada jogador,
+        cada partida e cada pessoa que veste ou apoia essa camisa.
+      </p>
+
+      <div class="honors">
+        <span class="honors-number" id="trophy-count">0</span>
+        <span>DESTAQUE<br>COMPETITIVO</span>
+      </div>
+
+      <div class="timeline" id="timeline"></div>
+    </div>
+
+    <div class="story-art">
+      <div class="story-ring">LP • LOS PESCADORES • LP • LOS PESCADORES •</div>
+      <div class="story-center">LP</div>
+    </div>
+
+    <span class="section-index story-index">04 / 06</span>
+  </section>
+
+  <!-- CAMISA -->
+  <section class="kit-section" id="camisa">
+    <div class="kit-copy">
+      <p class="eyebrow">NOSSA IDENTIDADE EM CAMPO</p>
+      <h2>A CAMISA<br><em>ALVINEGRA.</em></h2>
+
+      <p>
+        Branco, preto e o escudo que representa os Los Pescadores.
+        A camisa titular do clube.
+      </p>
+
+      <span class="kit-tag">UNIFORME TITULAR • 2025/26</span>
+    </div>
+
+    <div class="kit-image-wrap">
+      <img src="camisa-titular.jpg"
+        alt="Camisa titular branca dos Los Pescadores">
+    </div>
+  </section>
+
+  <!-- ARTILHARIA -->
+  <section class="section" id="artilharia">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">QUEM GUARDA AS REDES</p>
+        <h2>ARTILHARIA <em>DO TIME</em></h2>
+      </div>
+      <span class="section-index">05 / 06</span>
+    </div>
+
+    <div class="scorer-table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>JOGADOR</th>
+            <th>GOLS</th>
+          </tr>
+        </thead>
+        <tbody id="scorer-table"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- PATROCINADORES -->
+  <section class="sponsors-section" id="patrocinadores">
+    <div class="sponsors-container">
+
+      <p class="eyebrow">QUEM FORTALECE NOSSA CAMINHADA</p>
+      <h2>NOSSOS <em>PATROCINADORES</em></h2>
+
+      <p class="sponsors-description">
+        Empresas que acreditam no Los Pescadores FC
+        e fazem parte da nossa história.
+      </p>
+
+      <div class="sponsors-grid">
+
+        <div class="sponsor-card">
+          <img src="roloff.png"
+            alt="Logo Roloff Transportes"
+            class="sponsor-logo"
+            onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+
           <div class="sponsor-fallback">RT</div>
           <h3>Roloff Transportes</h3>
           <span>PATROCINADOR OFICIAL</span>
         </div>
 
         <div class="sponsor-card">
-          <img src="assets/patrocinadores/frutas-steffen.png"
-               alt="Logo Frutas Steffen"
-               class="sponsor-logo"
-               onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <img src="frutas-steffen.png"
+            alt="Logo Frutas Steffen"
+            class="sponsor-logo"
+            onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+
           <div class="sponsor-fallback">FS</div>
           <h3>Frutas Steffen</h3>
           <span>PATROCINADOR OFICIAL</span>
         </div>
 
         <div class="sponsor-card">
-          <img src="assets/patrocinadores/massas-garces.png"
-               alt="Logo Massas Garces"
-               class="sponsor-logo"
-               onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <img src="massas-garces.png"
+            alt="Logo Massas Garces"
+            class="sponsor-logo"
+            onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+
           <div class="sponsor-fallback">MG</div>
           <h3>Massas Tarandini</h3>
           <span>PATROCINADOR OFICIAL</span>
@@ -246,6 +480,7 @@
 
 </main>
 
+<!-- RODAPÉ -->
 <footer>
   <div class="footer-brand">LOS <b>PESCADORES</b></div>
   <p>RAÇA. UNIÃO. RESPEITO.</p>
