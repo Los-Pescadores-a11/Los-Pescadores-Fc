@@ -44,7 +44,7 @@ const CLUB_DATA = {
     { opponent: "Lions", homeScore: 8, awayScore: 8, status: "played" },
     { opponent: "Lions", homeScore: 8, awayScore: 6, status: "played" },
     { opponent: "Fúria", homeScore: 9, awayScore: 11, status: "played" },
-    { opponent: "Lions", homeScore: 9, awayScore: 9, status: "played" },
+    { opponent: "Lions", homeScore: 9, awayScore: 8, status: "played" },
     { opponent: "Estrela Negra", homeScore: 2, awayScore: 10, status: "played" },
     { opponent: "Riveira", homeScore: 2, awayScore: 6, status: "played" },
     { opponent: "CSU", homeScore: 7, awayScore: 3, status: "played" },
