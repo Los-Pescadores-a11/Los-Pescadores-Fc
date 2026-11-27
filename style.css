@@ -17,3 +17,107 @@
 .timeline-item span{display:block;color:#999;font-size:9px;letter-spacing:1.4px;margin-bottom:4px}
 .timeline-item strong{font-size:11px;letter-spacing:.3px}
 @media(max-width:850px){.kit-section{padding:70px 7%;grid-template-columns:1fr}.kit-image-wrap{height:390px}.timeline{max-width:500px}}
+/* =========================
+   PATROCINADORES
+========================= */
+
+.sponsors-section {
+  background: #090909;
+  color: #f4f4f1;
+  padding: 100px 9%;
+  text-align: center;
+}
+
+.sponsors-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sponsors-section h2 {
+  font-family: var(--display);
+  font-size: clamp(42px, 6vw, 72px);
+  font-weight: 900;
+  margin: 0 0 18px;
+}
+
+.sponsors-section h2 em {
+  color: #888;
+  font-style: normal;
+}
+
+.sponsors-description {
+  color: #aaa;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 45px;
+}
+
+.sponsors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.sponsor-card {
+  background: #151515;
+  border: 1px solid #303030;
+  border-radius: 12px;
+  padding: 35px 20px;
+  transition: .25s;
+}
+
+.sponsor-card:hover {
+  transform: translateY(-6px);
+  border-color: #aaa;
+}
+
+.sponsor-logo {
+  width: 100%;
+  max-width: 190px;
+  height: 115px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+.sponsor-fallback {
+  width: 85px;
+  height: 85px;
+  margin: 15px auto 35px;
+  border: 2px solid #eee;
+  border-radius: 50%;
+  display: none;
+  place-items: center;
+  font-family: var(--display);
+  font-size: 27px;
+  font-weight: 900;
+}
+
+.sponsor-card h3 {
+  font-family: var(--display);
+  font-size: 23px;
+  margin: 0 0 12px;
+}
+
+.sponsor-card span {
+  color: #999;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.sponsors-thanks {
+  color: #888;
+  font-size: 12px;
+  margin-top: 45px;
+}
+
+@media (max-width: 700px) {
+  .sponsors-section {
+    padding: 75px 7%;
+  }
+
+  .sponsors-grid {
+    grid-template-columns: 1fr;
+  }
+}
