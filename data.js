@@ -22,17 +22,17 @@ const CLUB_DATA = {
 
   // ARTILHARIA
   scorers: [
-    { name: "Lucas Petry", position: "Atacante", goals: 33 },
+    { name: "Lucas Petry", position: "Atacante", goals: 34 },
     { name: "Theo Becker", position: "Meio-campista", goals: 13 },
-    { name: "Bernardo Fonseca", position: "Atacante", goals: 6 },
+    { name: "Bernardo Fonseca", position: "Atacante", goals: 7 },
     { name: "Renan Dias", position: "Defensor", goals: 5 },
     { name: "Guilherme Beleti", position: "Defensor", goals: 5 },
     { name: "Tavares", position: "Atacante", goals: 4 },
     { name: "Henry", position: "Atacante", goals: 4 },
+    { name: "Matheus Bersch", position: "Atacante", goals: 1 },
     { name: "Murilo Hexsel", position: "Defensor", goals: 1 },
     { name: "Chico", position: "Defensor", goals: 1 },
     { name: "Davi Steffen", position: "Goleiro", goals: 0 },
-    { name: "Matheus Bersch", position: "Atacante", goals: 0 },
     { name: "Gustavo Correia", position: "Meio-campista", goals: 0 },
     { name: "Gabriel Gambim", position: "Meio-campista", goals: 0 }
   ],
@@ -55,12 +55,12 @@ const CLUB_DATA = {
     { opponent: "La Firma", homeScore: 3, awayScore: 3, status: "played" },
     { opponent: "La Fúria", homeScore: 3, awayScore: 2, status: "played" },
     { opponent: "Estrela Gaúcha", homeScore: 2, awayScore: 4, status: "played" },
-
-    // PRÓXIMO JOGO
     {
       date: "2026-11-27",
       opponent: "José Alvinegro",
-      status: "upcoming"
+      homeScore: 3,
+      awayScore: 5,
+      status: "played"
     }
   ],
 
